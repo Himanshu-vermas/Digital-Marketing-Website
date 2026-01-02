@@ -1,0 +1,45 @@
+@media screen and (max-width: 1400px) {
+    .container{
+        max-width: 1140px;
+    }
+
+    .logoipsum-skider figure{
+        padding: 30px 18px;
+    }
+
+    .team-img{
+        min-width: 277px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .container{
+        max-width: 960px;
+    }
+    .team-img{
+        min-width: 232px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .container{
+        max-width: 925px;
+    }
+    .feature .flex{
+        flex-wrap: wrap;
+    }
+
+    .header-card{
+        width: 50%;
+    }
+
+    .header-card:nth-child(3),
+    .header-card:nth-child(4) {
+        margin: 0;
+    }
+
+    .feature h4{
+        width: 100%;
+        margin: 19px 0 15px 0;
+    }
+}
